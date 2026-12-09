@@ -1,0 +1,105 @@
+company,fiscal_year,statement,line_item,value_usd_millions
+Granite Manufacturing Co.,2022,Income/Cash flow,Revenue,3300.0
+Granite Manufacturing Co.,2022,Income/Cash flow,Cost of goods sold,2491.5
+Granite Manufacturing Co.,2022,Income/Cash flow,Gross profit,808.5
+Granite Manufacturing Co.,2022,Income/Cash flow,R&D,49.5
+Granite Manufacturing Co.,2022,Income/Cash flow,SG&A,379.5
+Granite Manufacturing Co.,2022,Income/Cash flow,D&A,181.5
+Granite Manufacturing Co.,2022,Income/Cash flow,EBITDA,379.5
+Granite Manufacturing Co.,2022,Income/Cash flow,Operating profit (EBIT),198.0
+Granite Manufacturing Co.,2022,Income/Cash flow,Interest expense,95.2
+Granite Manufacturing Co.,2022,Income/Cash flow,Interest income,2.2
+Granite Manufacturing Co.,2022,Income/Cash flow,Profit before tax,105.0
+Granite Manufacturing Co.,2022,Income/Cash flow,Income tax,24.2
+Granite Manufacturing Co.,2022,Income/Cash flow,Net income,80.8
+Granite Manufacturing Co.,2022,Income/Cash flow,Dividends,20.2
+Granite Manufacturing Co.,2022,Balance sheet,Cash,150.0
+Granite Manufacturing Co.,2022,Balance sheet,Trade receivables,480.0
+Granite Manufacturing Co.,2022,Balance sheet,Inventories,640.0
+Granite Manufacturing Co.,2022,Balance sheet,Other current assets,60.0
+Granite Manufacturing Co.,2022,Balance sheet,Total current assets,1330.0
+Granite Manufacturing Co.,2022,Balance sheet,PP&E (net),1900.0
+Granite Manufacturing Co.,2022,Balance sheet,Goodwill and intangibles,150.0
+Granite Manufacturing Co.,2022,Balance sheet,Total assets,3380.0
+Granite Manufacturing Co.,2022,Balance sheet,Trade payables,410.0
+Granite Manufacturing Co.,2022,Balance sheet,Accrued expenses and deferred revenue,190.0
+Granite Manufacturing Co.,2022,Balance sheet,Short-term debt,250.0
+Granite Manufacturing Co.,2022,Balance sheet,Total current liabilities,850.0
+Granite Manufacturing Co.,2022,Balance sheet,Long-term debt,1150.0
+Granite Manufacturing Co.,2022,Balance sheet,Total liabilities,2000.0
+Granite Manufacturing Co.,2022,Balance sheet,Share capital,500.0
+Granite Manufacturing Co.,2022,Balance sheet,Retained earnings,880.0
+Granite Manufacturing Co.,2022,Balance sheet,Total equity,1380.0
+Granite Manufacturing Co.,2022,Balance sheet,Total liabilities and equity,3380.0
+Granite Manufacturing Co.,2023,Income/Cash flow,Revenue,3250.5
+Granite Manufacturing Co.,2023,Income/Cash flow,Cost of goods sold,2649.2
+Granite Manufacturing Co.,2023,Income/Cash flow,Gross profit,601.3
+Granite Manufacturing Co.,2023,Income/Cash flow,R&D,48.8
+Granite Manufacturing Co.,2023,Income/Cash flow,SG&A,406.3
+Granite Manufacturing Co.,2023,Income/Cash flow,D&A,182.0
+Granite Manufacturing Co.,2023,Income/Cash flow,EBITDA,146.2
+Granite Manufacturing Co.,2023,Income/Cash flow,Operating profit (EBIT),-35.8
+Granite Manufacturing Co.,2023,Income/Cash flow,Interest expense,99.8
+Granite Manufacturing Co.,2023,Income/Cash flow,Interest income,2.2
+Granite Manufacturing Co.,2023,Income/Cash flow,Profit before tax,-133.4
+Granite Manufacturing Co.,2023,Income/Cash flow,Income tax,-30.7
+Granite Manufacturing Co.,2023,Income/Cash flow,Net income,-102.7
+Granite Manufacturing Co.,2023,Income/Cash flow,Dividends,0.0
+Granite Manufacturing Co.,2023,Income/Cash flow,Capital expenditure,130.0
+Granite Manufacturing Co.,2023,Income/Cash flow,Operating cash flow,143.1
+Granite Manufacturing Co.,2023,Income/Cash flow,Investing cash flow,-130.0
+Granite Manufacturing Co.,2023,Income/Cash flow,Financing cash flow,50.0
+Granite Manufacturing Co.,2023,Balance sheet,Cash,213.1
+Granite Manufacturing Co.,2023,Balance sheet,Trade receivables,472.0
+Granite Manufacturing Co.,2023,Balance sheet,Inventories,522.6
+Granite Manufacturing Co.,2023,Balance sheet,Other current assets,58.5
+Granite Manufacturing Co.,2023,Balance sheet,Total current assets,1266.2
+Granite Manufacturing Co.,2023,Balance sheet,PP&E (net),1848.0
+Granite Manufacturing Co.,2023,Balance sheet,Goodwill and intangibles,150.0
+Granite Manufacturing Co.,2023,Balance sheet,Total assets,3264.2
+Granite Manufacturing Co.,2023,Balance sheet,Trade payables,348.4
+Granite Manufacturing Co.,2023,Balance sheet,Accrued expenses and deferred revenue,188.5
+Granite Manufacturing Co.,2023,Balance sheet,Short-term debt,250.0
+Granite Manufacturing Co.,2023,Balance sheet,Total current liabilities,786.9
+Granite Manufacturing Co.,2023,Balance sheet,Long-term debt,1200.0
+Granite Manufacturing Co.,2023,Balance sheet,Total liabilities,1986.9
+Granite Manufacturing Co.,2023,Balance sheet,Share capital,500.0
+Granite Manufacturing Co.,2023,Balance sheet,Retained earnings,777.3
+Granite Manufacturing Co.,2023,Balance sheet,Total equity,1277.3
+Granite Manufacturing Co.,2023,Balance sheet,Total liabilities and equity,3264.2
+Granite Manufacturing Co.,2024,Income/Cash flow,Revenue,3396.8
+Granite Manufacturing Co.,2024,Income/Cash flow,Cost of goods sold,2608.7
+Granite Manufacturing Co.,2024,Income/Cash flow,Gross profit,788.1
+Granite Manufacturing Co.,2024,Income/Cash flow,R&D,51.0
+Granite Manufacturing Co.,2024,Income/Cash flow,SG&A,400.8
+Granite Manufacturing Co.,2024,Income/Cash flow,D&A,183.4
+Granite Manufacturing Co.,2024,Income/Cash flow,EBITDA,336.3
+Granite Manufacturing Co.,2024,Income/Cash flow,Operating profit (EBIT),152.9
+Granite Manufacturing Co.,2024,Income/Cash flow,Interest expense,95.9
+Granite Manufacturing Co.,2024,Income/Cash flow,Interest income,3.2
+Granite Manufacturing Co.,2024,Income/Cash flow,Profit before tax,60.2
+Granite Manufacturing Co.,2024,Income/Cash flow,Income tax,13.8
+Granite Manufacturing Co.,2024,Income/Cash flow,Net income,46.4
+Granite Manufacturing Co.,2024,Income/Cash flow,Dividends,9.3
+Granite Manufacturing Co.,2024,Income/Cash flow,Capital expenditure,108.7
+Granite Manufacturing Co.,2024,Income/Cash flow,Operating cash flow,299.8
+Granite Manufacturing Co.,2024,Income/Cash flow,Investing cash flow,-108.7
+Granite Manufacturing Co.,2024,Income/Cash flow,Financing cash flow,-169.3
+Granite Manufacturing Co.,2024,Balance sheet,Cash,234.9
+Granite Manufacturing Co.,2024,Balance sheet,Trade receivables,474.6
+Granite Manufacturing Co.,2024,Balance sheet,Inventories,471.7
+Granite Manufacturing Co.,2024,Balance sheet,Other current assets,61.1
+Granite Manufacturing Co.,2024,Balance sheet,Total current assets,1242.3
+Granite Manufacturing Co.,2024,Balance sheet,PP&E (net),1773.3
+Granite Manufacturing Co.,2024,Balance sheet,Goodwill and intangibles,150.0
+Granite Manufacturing Co.,2024,Balance sheet,Total assets,3165.6
+Granite Manufacturing Co.,2024,Balance sheet,Trade payables,357.4
+Granite Manufacturing Co.,2024,Balance sheet,Accrued expenses and deferred revenue,203.8
+Granite Manufacturing Co.,2024,Balance sheet,Short-term debt,210.0
+Granite Manufacturing Co.,2024,Balance sheet,Total current liabilities,771.2
+Granite Manufacturing Co.,2024,Balance sheet,Long-term debt,1080.0
+Granite Manufacturing Co.,2024,Balance sheet,Total liabilities,1851.2
+Granite Manufacturing Co.,2024,Balance sheet,Share capital,500.0
+Granite Manufacturing Co.,2024,Balance sheet,Retained earnings,814.4
+Granite Manufacturing Co.,2024,Balance sheet,Total equity,1314.4
+Granite Manufacturing Co.,2024,Balance sheet,Total liabilities and equity,3165.6

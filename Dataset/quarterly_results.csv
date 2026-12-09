@@ -1,0 +1,73 @@
+company,fiscal_year,quarter,line_item,value_usd_millions
+Granite Manufacturing Co.,2023,Q1,Revenue,796.4
+Granite Manufacturing Co.,2023,Q1,Cost of goods sold,633.1
+Granite Manufacturing Co.,2023,Q1,Gross profit,163.3
+Granite Manufacturing Co.,2023,Q1,EBITDA,51.9
+Granite Manufacturing Co.,2023,Q1,Operating profit (EBIT),6.4
+Granite Manufacturing Co.,2023,Q1,Net income,-13.8
+Granite Manufacturing Co.,2023,Q1,Cash (quarter-end),165.8
+Granite Manufacturing Co.,2023,Q1,Total debt (quarter-end),1412.5
+Granite Manufacturing Co.,2023,Q1,Order backlog (quarter-end),1510.0
+Granite Manufacturing Co.,2023,Q2,Revenue,828.9
+Granite Manufacturing Co.,2023,Q2,Cost of goods sold,671.4
+Granite Manufacturing Co.,2023,Q2,Gross profit,157.5
+Granite Manufacturing Co.,2023,Q2,EBITDA,41.5
+Granite Manufacturing Co.,2023,Q2,Operating profit (EBIT),-4.0
+Granite Manufacturing Co.,2023,Q2,Net income,-21.8
+Granite Manufacturing Co.,2023,Q2,Cash (quarter-end),181.6
+Granite Manufacturing Co.,2023,Q2,Total debt (quarter-end),1425.0
+Granite Manufacturing Co.,2023,Q2,Order backlog (quarter-end),1500.0
+Granite Manufacturing Co.,2023,Q3,Revenue,812.6
+Granite Manufacturing Co.,2023,Q3,Cost of goods sold,666.3
+Granite Manufacturing Co.,2023,Q3,Gross profit,146.3
+Granite Manufacturing Co.,2023,Q3,EBITDA,32.5
+Granite Manufacturing Co.,2023,Q3,Operating profit (EBIT),-13.0
+Granite Manufacturing Co.,2023,Q3,Net income,-28.7
+Granite Manufacturing Co.,2023,Q3,Cash (quarter-end),197.3
+Granite Manufacturing Co.,2023,Q3,Total debt (quarter-end),1437.5
+Granite Manufacturing Co.,2023,Q3,Order backlog (quarter-end),1490.0
+Granite Manufacturing Co.,2023,Q4,Revenue,812.6
+Granite Manufacturing Co.,2023,Q4,Cost of goods sold,678.4
+Granite Manufacturing Co.,2023,Q4,Gross profit,134.2
+Granite Manufacturing Co.,2023,Q4,EBITDA,20.3
+Granite Manufacturing Co.,2023,Q4,Operating profit (EBIT),-25.2
+Granite Manufacturing Co.,2023,Q4,Net income,-38.4
+Granite Manufacturing Co.,2023,Q4,Cash (quarter-end),213.1
+Granite Manufacturing Co.,2023,Q4,Total debt (quarter-end),1450.0
+Granite Manufacturing Co.,2023,Q4,Order backlog (quarter-end),1480.0
+Granite Manufacturing Co.,2024,Q1,Revenue,808.4
+Granite Manufacturing Co.,2024,Q1,Cost of goods sold,642.7
+Granite Manufacturing Co.,2024,Q1,Gross profit,165.7
+Granite Manufacturing Co.,2024,Q1,EBITDA,58.2
+Granite Manufacturing Co.,2024,Q1,Operating profit (EBIT),12.3
+Granite Manufacturing Co.,2024,Q1,Net income,-8.4
+Granite Manufacturing Co.,2024,Q1,Cash (quarter-end),218.6
+Granite Manufacturing Co.,2024,Q1,Total debt (quarter-end),1410.0
+Granite Manufacturing Co.,2024,Q1,Order backlog (quarter-end),1537.5
+Granite Manufacturing Co.,2024,Q2,Revenue,856.0
+Granite Manufacturing Co.,2024,Q2,Cost of goods sold,663.4
+Granite Manufacturing Co.,2024,Q2,Gross profit,192.6
+Granite Manufacturing Co.,2024,Q2,EBITDA,78.8
+Granite Manufacturing Co.,2024,Q2,Operating profit (EBIT),32.9
+Granite Manufacturing Co.,2024,Q2,Net income,7.5
+Granite Manufacturing Co.,2024,Q2,Cash (quarter-end),224.0
+Granite Manufacturing Co.,2024,Q2,Total debt (quarter-end),1370.0
+Granite Manufacturing Co.,2024,Q2,Order backlog (quarter-end),1595.0
+Granite Manufacturing Co.,2024,Q3,Revenue,856.0
+Granite Manufacturing Co.,2024,Q3,Cost of goods sold,650.6
+Granite Manufacturing Co.,2024,Q3,Gross profit,205.4
+Granite Manufacturing Co.,2024,Q3,EBITDA,91.6
+Granite Manufacturing Co.,2024,Q3,Operating profit (EBIT),45.7
+Granite Manufacturing Co.,2024,Q3,Net income,17.3
+Granite Manufacturing Co.,2024,Q3,Cash (quarter-end),229.4
+Granite Manufacturing Co.,2024,Q3,Total debt (quarter-end),1330.0
+Granite Manufacturing Co.,2024,Q3,Order backlog (quarter-end),1652.5
+Granite Manufacturing Co.,2024,Q4,Revenue,876.4
+Granite Manufacturing Co.,2024,Q4,Cost of goods sold,652.0
+Granite Manufacturing Co.,2024,Q4,Gross profit,224.4
+Granite Manufacturing Co.,2024,Q4,EBITDA,107.7
+Granite Manufacturing Co.,2024,Q4,Operating profit (EBIT),62.0
+Granite Manufacturing Co.,2024,Q4,Net income,30.0
+Granite Manufacturing Co.,2024,Q4,Cash (quarter-end),234.9
+Granite Manufacturing Co.,2024,Q4,Total debt (quarter-end),1290.0
+Granite Manufacturing Co.,2024,Q4,Order backlog (quarter-end),1710.0

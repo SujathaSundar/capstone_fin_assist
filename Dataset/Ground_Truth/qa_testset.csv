@@ -1,0 +1,62 @@
+id,company,category,question,expected_answer,source_section,source_doc
+Q001,Granite Manufacturing Co.,fact,What was Granite's revenue in FY2024?,"USD 3,396.8 million",Income Statement,granite_annual_report_FY2024.pdf
+Q002,Granite Manufacturing Co.,fact,What was Granite's net income in FY2024?,USD 46.4 million,Income Statement,granite_annual_report_FY2024.pdf
+Q003,Granite Manufacturing Co.,fact,What were the basic earnings per share of Granite in FY2023?,USD -0.51,Income Statement,granite_annual_report_FY2024.pdf
+Q004,Granite Manufacturing Co.,fact,How much cash did Granite hold at 31 December 2024?,USD 234.9 million,Balance Sheet,granite_balance_sheet_31Dec2024.pdf
+Q005,Granite Manufacturing Co.,fact,What were Granite's total assets at 31 December 2024?,"USD 3,165.6 million",Balance Sheet,granite_balance_sheet_31Dec2024.pdf
+Q006,Granite Manufacturing Co.,fact,What was the net cash from operating activities of Granite in FY2024?,USD 299.8 million,Cash Flow Statement,granite_annual_report_FY2024.pdf
+Q007,Granite Manufacturing Co.,fact,Who is the Chief Financial Officer of Granite?,Grace Nwosu,Business Overview,granite_annual_report_FY2024.pdf
+Q008,Granite Manufacturing Co.,fact,Who is the external auditor of Granite Manufacturing Co.?,Brightwater Audit Group,Business Overview,granite_annual_report_FY2024.pdf
+Q009,Granite Manufacturing Co.,fact,How many manufacturing plants did Granite operate at the end of FY2024?,17,Operating highlights,granite_annual_report_FY2024.pdf
+Q010,Granite Manufacturing Co.,calculation,By what percentage did Granite's revenue change from FY2023 to FY2024?,+4.5% (approx.),Income Statement,granite_annual_report_FY2024.pdf
+Q011,Granite Manufacturing Co.,ratio,What was Granite's gross margin in FY2024?,23.2%,Financial Highlights,granite_annual_report_FY2024.pdf
+Q012,Granite Manufacturing Co.,ratio,What was Granite's current ratio at the end of FY2024?,1.61,Financial Highlights / Balance Sheet,granite_balance_sheet_31Dec2024.pdf
+Q013,Granite Manufacturing Co.,ratio,What was Granite's debt-to-equity ratio at the end of FY2024?,0.98,Financial Highlights / Balance Sheet,granite_balance_sheet_31Dec2024.pdf
+Q014,Granite Manufacturing Co.,calculation,What was Granite's free cash flow in FY2024?,USD 191.1 million (operating cash flow minus capex),Cash Flow Statement,granite_annual_report_FY2024.pdf
+Q015,Granite Manufacturing Co.,calculation,"Did Granite's net debt increase or decrease in FY2024, and to what level?","Decrease; net debt was USD 1,055.1 million (FY2023: 1,236.9)",Financial Highlights,granite_annual_report_FY2024.pdf
+Q016,Granite Manufacturing Co.,segment,Which was Granite's largest segment by revenue in FY2024 and what was its revenue?,"Industrial Components, USD 1,528.6 million",Segment performance,granite_annual_report_FY2024.pdf
+Q017,Granite Manufacturing Co.,summary,Summarise Granite's FY2024 financial performance in a few sentences.,"Revenue USD 3,396.8m (+4.5%), net income USD 46.4m after a FY2023 loss, gross margin 23.2%, free cash flow USD 191.1m, net debt USD 1,055.1m.",Letter from the Chair / MD&A,granite_annual_report_FY2024.pdf
+Q018,Granite Manufacturing Co.,summary,What are the main risks that Granite identifies?,Cyclical demand; Commodity prices; Leverage; Restructuring execution; Labour relations,Principal Risks,granite_annual_report_FY2024.pdf
+Q019,Granite Manufacturing Co.,outlook,What outlook does Granite give for FY2025 in its annual report?,Granite expects FY2025 revenue growth of 3% to 5% and further gross margin improvement.,Notes / Outlook,granite_annual_report_FY2024.pdf
+Q020,Granite Manufacturing Co.,comparison,How did Granite's net income in FY2024 compare with FY2023?,FY2024 USD 46.4m vs FY2023 USD -102.7m (change of USD 149.1m),Income Statement,granite_annual_report_FY2024.pdf
+Q021,Granite Manufacturing Co.,comparison,Did Granite's gross margin improve or decline from FY2023 to FY2024?,Improved: 18.5% to 23.2%,Financial Highlights,granite_annual_report_FY2024.pdf
+Q022,Granite Manufacturing Co.,comparison,Which of Granite's segments grew the fastest in FY2024?,Heavy Equipment,Segment performance,granite_annual_report_FY2024.pdf
+Q023,Granite Manufacturing Co.,comparison,Did Granite pay a dividend in FY2023 and in FY2024?,"FY2023: no (USD 0.0m, suspended); FY2024: yes (USD 9.3m)",Notes / Cash Flow,granite_annual_report_FY2024.pdf
+Q024,Granite Manufacturing Co.,fact,What was Granite's revenue in FY2023?,"USD 3,250.5 million",Income Statement,granite_annual_report_FY2023.pdf
+Q025,Granite Manufacturing Co.,fact,What was Granite's net result in FY2023?,Net loss of USD 102.7 million,Income Statement,granite_annual_report_FY2023.pdf
+Q026,Granite Manufacturing Co.,fact,What was Granite's net income in FY2022?,USD 80.8 million,Income Statement (comparative),granite_annual_report_FY2023.pdf
+Q027,Granite Manufacturing Co.,fact,What happened to Granite's dividend in FY2023?,It was suspended to protect liquidity (FY2022 dividends: USD 20.2 million).,Letter from the Chair,granite_annual_report_FY2023.pdf
+Q028,Granite Manufacturing Co.,fact,What cash balance did Granite report at 31 December 2023?,USD 213.1 million,Balance Sheet,granite_balance_sheet_31Dec2023.pdf
+Q029,Granite Manufacturing Co.,fact,What were Granite's total liabilities at 31 December 2022?,"USD 2,000.0 million",Balance Sheet (comparative),granite_balance_sheet_31Dec2023.pdf
+Q030,Granite Manufacturing Co.,fact,What post-balance-sheet event did Granite disclose in its FY2023 annual report?,"On 8 February 2024 the Board approved the closure of two plants, Dayton (Ohio) and Sheffield (UK).",Note 6,granite_annual_report_FY2023.pdf
+Q031,Granite Manufacturing Co.,outlook,What outlook did Granite give for FY2024 in its FY2023 annual report?,Granite expects FY2024 revenue growth of 2% to 5% and a gross margin recovery to above 21%. Capital expenditure is expected to be about 3% of revenue.,Outlook,granite_annual_report_FY2023.pdf
+Q032,Granite Manufacturing Co.,ratio,What was Granite's gross margin in FY2022?,24.5%,Financial Highlights (comparative),granite_annual_report_FY2023.pdf
+Q033,Granite Manufacturing Co.,ratio,What was Granite's interest coverage ratio in FY2023?,-0.4x (negative because operating profit was a loss),Financial Highlights,granite_annual_report_FY2023.pdf
+Q034,Granite Manufacturing Co.,multi_document,By how much did Granite's total debt fall between 31 December 2023 and 31 December 2024?,"USD 160.0 million (from 1,450.0 to 1,290.0)",Notes: Debt / Balance Sheets,granite_annual_report_FY2024.pdf; granite_annual_report_FY2023.pdf
+Q035,Granite Manufacturing Co.,quarterly,What was Granite's revenue in Q3 FY2024?,USD 856.0 million,Results table,granite_Q3_FY2024_results.pdf
+Q036,Granite Manufacturing Co.,quarterly,What was Granite's net income in Q3 FY2024?,USD 17.3 million,Results table,granite_Q3_FY2024_results.pdf
+Q037,Granite Manufacturing Co.,quarterly,What was the gross margin in Q4 FY2024?,25.6%,Results table,granite_Q4_FY2024_results.pdf
+Q038,Granite Manufacturing Co.,quarterly,What was year-to-date revenue at the end of Q2 FY2024?,"USD 1,664.4 million",Results table (YTD),granite_Q2_FY2024_results.pdf
+Q039,Granite Manufacturing Co.,quarterly,How much cash did Granite have at 30 June 2024?,USD 224.0 million,Balance sheet items,granite_Q2_FY2024_results.pdf
+Q040,Granite Manufacturing Co.,quarterly,What was the order backlog at 31 March 2024?,"USD 1,537.5 million",Balance sheet items,granite_Q1_FY2024_results.pdf
+Q041,Granite Manufacturing Co.,quarterly,What was Granite's gross margin in Q2 FY2023?,19.0%,Results table,granite_Q2_FY2023_results.pdf
+Q042,Granite Manufacturing Co.,quarterly,"Which quarter of FY2023 had the lowest net income, and what was it?","Q4, USD -38.4 million",Results tables,granite_Q1_FY2023_results.pdf; granite_Q2_FY2023_results.pdf; granite_Q3_FY2023_results.pdf; granite_Q4_FY2023_results.pdf
+Q043,Granite Manufacturing Co.,quarterly,Which quarter of FY2024 had the highest gross margin?,Q4,Results tables,granite_Q1_FY2024_results.pdf; granite_Q2_FY2024_results.pdf; granite_Q3_FY2024_results.pdf; granite_Q4_FY2024_results.pdf
+Q044,Granite Manufacturing Co.,multi_document,Add up Granite's quarterly revenue for FY2024. Does it match the annual report?,"Sum of the four quarters is USD 3,396.8 million, equal to annual revenue of USD 3,396.8 million.",Quarterly results vs Income Statement,granite_Q1_FY2024_results.pdf; granite_Q2_FY2024_results.pdf; granite_Q3_FY2024_results.pdf; granite_Q4_FY2024_results.pdf; granite_annual_report_FY2024.pdf
+Q045,Granite Manufacturing Co.,quarterly,How did Q4 FY2024 revenue compare with Q4 FY2023?,USD 876.4m vs USD 812.6m (+7.9%),Results table,granite_Q4_FY2024_results.pdf
+Q046,Granite Manufacturing Co.,transcript,"What annualised savings did management say the plant closures would deliver, and how much was realised in 2024?",USD 38 million annualised; USD 22 million realised in 2024.,CEO remarks,granite_Q4_FY2024_earnings_call.pdf
+Q047,Granite Manufacturing Co.,transcript,What capital expenditure level did the CFO guide for 2025?,About 3.0% of revenue.,CFO guidance,granite_Q4_FY2024_earnings_call.pdf
+Q048,Granite Manufacturing Co.,transcript,What leverage target did the CFO give?,Net debt to EBITDA below 3.0x by the end of 2026 (it was 3.1x at the end of 2024).,Q&A,granite_Q4_FY2024_earnings_call.pdf
+Q049,Granite Manufacturing Co.,transcript,"What share of revenue is the aftermarket services target, and by when?",25% of revenue by 2027 (19% in 2024).,Q&A,granite_Q4_FY2024_earnings_call.pdf
+Q050,Granite Manufacturing Co.,transcript,How much of the term loan will be prepaid in 2025?,USD 100 million of the senior secured term loan.,CFO guidance,granite_Q4_FY2024_earnings_call.pdf
+Q051,Granite Manufacturing Co.,transcript,What proportion of expected 2025 steel needs has been hedged?,About 60%.,Q&A,granite_Q4_FY2024_earnings_call.pdf
+Q052,Granite Manufacturing Co.,transcript,Which analyst asked about the long-term plan for aftermarket services in the Q4 FY2024 call?,Michael Brandt (Harlow Securities),Q&A,granite_Q4_FY2024_earnings_call.pdf
+Q053,Granite Manufacturing Co.,transcript,What one-off costs affected cost of goods sold in 2023?,One-off consolidation costs of USD 27 million.,CEO remarks,granite_Q4_FY2023_earnings_call.pdf
+Q054,Granite Manufacturing Co.,transcript,How large is the undrawn revolving credit facility mentioned in the FY2023 call?,USD 300 million.,CFO remarks,granite_Q4_FY2023_earnings_call.pdf
+Q055,Granite Manufacturing Co.,transcript,"When did the Board approve the plant closures, and which plants were involved?",8 February 2024; Dayton (Ohio) and Sheffield (UK).,CEO remarks,granite_Q4_FY2023_earnings_call.pdf; granite_annual_report_FY2023.pdf
+Q056,Granite Manufacturing Co.,unanswerable,What was the salary of Granite's CEO in FY2024?,NOT_IN_DOCUMENT - compensation is not disclosed; the assistant should say it cannot find this.,-,-
+Q057,Granite Manufacturing Co.,unanswerable,What is Granite's share price today?,NOT_IN_DOCUMENT - the documents contain no market price; the assistant should decline.,-,-
+Q058,Granite Manufacturing Co.,unanswerable,How many employees did Granite have in FY2019?,NOT_IN_DOCUMENT - only FY2022 to FY2024 are covered.,-,-
+Q059,Granite Manufacturing Co.,memory_followup,(Turn 1) What was Granite's revenue in FY2024?  (Turn 2) And what about the year before?,"Turn 2 should resolve to FY2023 revenue: USD 3,250.5 million",Income Statement,granite_annual_report_FY2024.pdf
+Q060,Granite Manufacturing Co.,memory_followup,(Turn 1) What is Granite's current ratio?  (Turn 2) How does that compare with its quick ratio?,Current 1.61 vs quick 1.00,Financial Highlights,granite_annual_report_FY2024.pdf
+Q061,Granite Manufacturing Co.,memory_followup,(Turn 1) What was revenue in Q3 FY2024?  (Turn 2) And net income for that quarter?,Turn 2 should resolve to Q3 FY2024 net income: USD 17.3 million,Results table,granite_Q3_FY2024_results.pdf

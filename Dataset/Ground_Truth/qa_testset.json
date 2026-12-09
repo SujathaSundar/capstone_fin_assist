@@ -1,0 +1,551 @@
+[
+  {
+    "id": "Q001",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What was Granite's revenue in FY2024?",
+    "expected_answer": "USD 3,396.8 million",
+    "source_section": "Income Statement",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q002",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What was Granite's net income in FY2024?",
+    "expected_answer": "USD 46.4 million",
+    "source_section": "Income Statement",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q003",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What were the basic earnings per share of Granite in FY2023?",
+    "expected_answer": "USD -0.51",
+    "source_section": "Income Statement",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q004",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "How much cash did Granite hold at 31 December 2024?",
+    "expected_answer": "USD 234.9 million",
+    "source_section": "Balance Sheet",
+    "source_doc": "granite_balance_sheet_31Dec2024.pdf"
+  },
+  {
+    "id": "Q005",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What were Granite's total assets at 31 December 2024?",
+    "expected_answer": "USD 3,165.6 million",
+    "source_section": "Balance Sheet",
+    "source_doc": "granite_balance_sheet_31Dec2024.pdf"
+  },
+  {
+    "id": "Q006",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What was the net cash from operating activities of Granite in FY2024?",
+    "expected_answer": "USD 299.8 million",
+    "source_section": "Cash Flow Statement",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q007",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "Who is the Chief Financial Officer of Granite?",
+    "expected_answer": "Grace Nwosu",
+    "source_section": "Business Overview",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q008",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "Who is the external auditor of Granite Manufacturing Co.?",
+    "expected_answer": "Brightwater Audit Group",
+    "source_section": "Business Overview",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q009",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "How many manufacturing plants did Granite operate at the end of FY2024?",
+    "expected_answer": "17",
+    "source_section": "Operating highlights",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q010",
+    "company": "Granite Manufacturing Co.",
+    "category": "calculation",
+    "question": "By what percentage did Granite's revenue change from FY2023 to FY2024?",
+    "expected_answer": "+4.5% (approx.)",
+    "source_section": "Income Statement",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q011",
+    "company": "Granite Manufacturing Co.",
+    "category": "ratio",
+    "question": "What was Granite's gross margin in FY2024?",
+    "expected_answer": "23.2%",
+    "source_section": "Financial Highlights",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q012",
+    "company": "Granite Manufacturing Co.",
+    "category": "ratio",
+    "question": "What was Granite's current ratio at the end of FY2024?",
+    "expected_answer": "1.61",
+    "source_section": "Financial Highlights / Balance Sheet",
+    "source_doc": "granite_balance_sheet_31Dec2024.pdf"
+  },
+  {
+    "id": "Q013",
+    "company": "Granite Manufacturing Co.",
+    "category": "ratio",
+    "question": "What was Granite's debt-to-equity ratio at the end of FY2024?",
+    "expected_answer": "0.98",
+    "source_section": "Financial Highlights / Balance Sheet",
+    "source_doc": "granite_balance_sheet_31Dec2024.pdf"
+  },
+  {
+    "id": "Q014",
+    "company": "Granite Manufacturing Co.",
+    "category": "calculation",
+    "question": "What was Granite's free cash flow in FY2024?",
+    "expected_answer": "USD 191.1 million (operating cash flow minus capex)",
+    "source_section": "Cash Flow Statement",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q015",
+    "company": "Granite Manufacturing Co.",
+    "category": "calculation",
+    "question": "Did Granite's net debt increase or decrease in FY2024, and to what level?",
+    "expected_answer": "Decrease; net debt was USD 1,055.1 million (FY2023: 1,236.9)",
+    "source_section": "Financial Highlights",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q016",
+    "company": "Granite Manufacturing Co.",
+    "category": "segment",
+    "question": "Which was Granite's largest segment by revenue in FY2024 and what was its revenue?",
+    "expected_answer": "Industrial Components, USD 1,528.6 million",
+    "source_section": "Segment performance",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q017",
+    "company": "Granite Manufacturing Co.",
+    "category": "summary",
+    "question": "Summarise Granite's FY2024 financial performance in a few sentences.",
+    "expected_answer": "Revenue USD 3,396.8m (+4.5%), net income USD 46.4m after a FY2023 loss, gross margin 23.2%, free cash flow USD 191.1m, net debt USD 1,055.1m.",
+    "source_section": "Letter from the Chair / MD&A",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q018",
+    "company": "Granite Manufacturing Co.",
+    "category": "summary",
+    "question": "What are the main risks that Granite identifies?",
+    "expected_answer": "Cyclical demand; Commodity prices; Leverage; Restructuring execution; Labour relations",
+    "source_section": "Principal Risks",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q019",
+    "company": "Granite Manufacturing Co.",
+    "category": "outlook",
+    "question": "What outlook does Granite give for FY2025 in its annual report?",
+    "expected_answer": "Granite expects FY2025 revenue growth of 3% to 5% and further gross margin improvement.",
+    "source_section": "Notes / Outlook",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q020",
+    "company": "Granite Manufacturing Co.",
+    "category": "comparison",
+    "question": "How did Granite's net income in FY2024 compare with FY2023?",
+    "expected_answer": "FY2024 USD 46.4m vs FY2023 USD -102.7m (change of USD 149.1m)",
+    "source_section": "Income Statement",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q021",
+    "company": "Granite Manufacturing Co.",
+    "category": "comparison",
+    "question": "Did Granite's gross margin improve or decline from FY2023 to FY2024?",
+    "expected_answer": "Improved: 18.5% to 23.2%",
+    "source_section": "Financial Highlights",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q022",
+    "company": "Granite Manufacturing Co.",
+    "category": "comparison",
+    "question": "Which of Granite's segments grew the fastest in FY2024?",
+    "expected_answer": "Heavy Equipment",
+    "source_section": "Segment performance",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q023",
+    "company": "Granite Manufacturing Co.",
+    "category": "comparison",
+    "question": "Did Granite pay a dividend in FY2023 and in FY2024?",
+    "expected_answer": "FY2023: no (USD 0.0m, suspended); FY2024: yes (USD 9.3m)",
+    "source_section": "Notes / Cash Flow",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q024",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What was Granite's revenue in FY2023?",
+    "expected_answer": "USD 3,250.5 million",
+    "source_section": "Income Statement",
+    "source_doc": "granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q025",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What was Granite's net result in FY2023?",
+    "expected_answer": "Net loss of USD 102.7 million",
+    "source_section": "Income Statement",
+    "source_doc": "granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q026",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What was Granite's net income in FY2022?",
+    "expected_answer": "USD 80.8 million",
+    "source_section": "Income Statement (comparative)",
+    "source_doc": "granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q027",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What happened to Granite's dividend in FY2023?",
+    "expected_answer": "It was suspended to protect liquidity (FY2022 dividends: USD 20.2 million).",
+    "source_section": "Letter from the Chair",
+    "source_doc": "granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q028",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What cash balance did Granite report at 31 December 2023?",
+    "expected_answer": "USD 213.1 million",
+    "source_section": "Balance Sheet",
+    "source_doc": "granite_balance_sheet_31Dec2023.pdf"
+  },
+  {
+    "id": "Q029",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What were Granite's total liabilities at 31 December 2022?",
+    "expected_answer": "USD 2,000.0 million",
+    "source_section": "Balance Sheet (comparative)",
+    "source_doc": "granite_balance_sheet_31Dec2023.pdf"
+  },
+  {
+    "id": "Q030",
+    "company": "Granite Manufacturing Co.",
+    "category": "fact",
+    "question": "What post-balance-sheet event did Granite disclose in its FY2023 annual report?",
+    "expected_answer": "On 8 February 2024 the Board approved the closure of two plants, Dayton (Ohio) and Sheffield (UK).",
+    "source_section": "Note 6",
+    "source_doc": "granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q031",
+    "company": "Granite Manufacturing Co.",
+    "category": "outlook",
+    "question": "What outlook did Granite give for FY2024 in its FY2023 annual report?",
+    "expected_answer": "Granite expects FY2024 revenue growth of 2% to 5% and a gross margin recovery to above 21%. Capital expenditure is expected to be about 3% of revenue.",
+    "source_section": "Outlook",
+    "source_doc": "granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q032",
+    "company": "Granite Manufacturing Co.",
+    "category": "ratio",
+    "question": "What was Granite's gross margin in FY2022?",
+    "expected_answer": "24.5%",
+    "source_section": "Financial Highlights (comparative)",
+    "source_doc": "granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q033",
+    "company": "Granite Manufacturing Co.",
+    "category": "ratio",
+    "question": "What was Granite's interest coverage ratio in FY2023?",
+    "expected_answer": "-0.4x (negative because operating profit was a loss)",
+    "source_section": "Financial Highlights",
+    "source_doc": "granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q034",
+    "company": "Granite Manufacturing Co.",
+    "category": "multi_document",
+    "question": "By how much did Granite's total debt fall between 31 December 2023 and 31 December 2024?",
+    "expected_answer": "USD 160.0 million (from 1,450.0 to 1,290.0)",
+    "source_section": "Notes: Debt / Balance Sheets",
+    "source_doc": "granite_annual_report_FY2024.pdf; granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q035",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "What was Granite's revenue in Q3 FY2024?",
+    "expected_answer": "USD 856.0 million",
+    "source_section": "Results table",
+    "source_doc": "granite_Q3_FY2024_results.pdf"
+  },
+  {
+    "id": "Q036",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "What was Granite's net income in Q3 FY2024?",
+    "expected_answer": "USD 17.3 million",
+    "source_section": "Results table",
+    "source_doc": "granite_Q3_FY2024_results.pdf"
+  },
+  {
+    "id": "Q037",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "What was the gross margin in Q4 FY2024?",
+    "expected_answer": "25.6%",
+    "source_section": "Results table",
+    "source_doc": "granite_Q4_FY2024_results.pdf"
+  },
+  {
+    "id": "Q038",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "What was year-to-date revenue at the end of Q2 FY2024?",
+    "expected_answer": "USD 1,664.4 million",
+    "source_section": "Results table (YTD)",
+    "source_doc": "granite_Q2_FY2024_results.pdf"
+  },
+  {
+    "id": "Q039",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "How much cash did Granite have at 30 June 2024?",
+    "expected_answer": "USD 224.0 million",
+    "source_section": "Balance sheet items",
+    "source_doc": "granite_Q2_FY2024_results.pdf"
+  },
+  {
+    "id": "Q040",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "What was the order backlog at 31 March 2024?",
+    "expected_answer": "USD 1,537.5 million",
+    "source_section": "Balance sheet items",
+    "source_doc": "granite_Q1_FY2024_results.pdf"
+  },
+  {
+    "id": "Q041",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "What was Granite's gross margin in Q2 FY2023?",
+    "expected_answer": "19.0%",
+    "source_section": "Results table",
+    "source_doc": "granite_Q2_FY2023_results.pdf"
+  },
+  {
+    "id": "Q042",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "Which quarter of FY2023 had the lowest net income, and what was it?",
+    "expected_answer": "Q4, USD -38.4 million",
+    "source_section": "Results tables",
+    "source_doc": "granite_Q1_FY2023_results.pdf; granite_Q2_FY2023_results.pdf; granite_Q3_FY2023_results.pdf; granite_Q4_FY2023_results.pdf"
+  },
+  {
+    "id": "Q043",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "Which quarter of FY2024 had the highest gross margin?",
+    "expected_answer": "Q4",
+    "source_section": "Results tables",
+    "source_doc": "granite_Q1_FY2024_results.pdf; granite_Q2_FY2024_results.pdf; granite_Q3_FY2024_results.pdf; granite_Q4_FY2024_results.pdf"
+  },
+  {
+    "id": "Q044",
+    "company": "Granite Manufacturing Co.",
+    "category": "multi_document",
+    "question": "Add up Granite's quarterly revenue for FY2024. Does it match the annual report?",
+    "expected_answer": "Sum of the four quarters is USD 3,396.8 million, equal to annual revenue of USD 3,396.8 million.",
+    "source_section": "Quarterly results vs Income Statement",
+    "source_doc": "granite_Q1_FY2024_results.pdf; granite_Q2_FY2024_results.pdf; granite_Q3_FY2024_results.pdf; granite_Q4_FY2024_results.pdf; granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q045",
+    "company": "Granite Manufacturing Co.",
+    "category": "quarterly",
+    "question": "How did Q4 FY2024 revenue compare with Q4 FY2023?",
+    "expected_answer": "USD 876.4m vs USD 812.6m (+7.9%)",
+    "source_section": "Results table",
+    "source_doc": "granite_Q4_FY2024_results.pdf"
+  },
+  {
+    "id": "Q046",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "What annualised savings did management say the plant closures would deliver, and how much was realised in 2024?",
+    "expected_answer": "USD 38 million annualised; USD 22 million realised in 2024.",
+    "source_section": "CEO remarks",
+    "source_doc": "granite_Q4_FY2024_earnings_call.pdf"
+  },
+  {
+    "id": "Q047",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "What capital expenditure level did the CFO guide for 2025?",
+    "expected_answer": "About 3.0% of revenue.",
+    "source_section": "CFO guidance",
+    "source_doc": "granite_Q4_FY2024_earnings_call.pdf"
+  },
+  {
+    "id": "Q048",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "What leverage target did the CFO give?",
+    "expected_answer": "Net debt to EBITDA below 3.0x by the end of 2026 (it was 3.1x at the end of 2024).",
+    "source_section": "Q&A",
+    "source_doc": "granite_Q4_FY2024_earnings_call.pdf"
+  },
+  {
+    "id": "Q049",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "What share of revenue is the aftermarket services target, and by when?",
+    "expected_answer": "25% of revenue by 2027 (19% in 2024).",
+    "source_section": "Q&A",
+    "source_doc": "granite_Q4_FY2024_earnings_call.pdf"
+  },
+  {
+    "id": "Q050",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "How much of the term loan will be prepaid in 2025?",
+    "expected_answer": "USD 100 million of the senior secured term loan.",
+    "source_section": "CFO guidance",
+    "source_doc": "granite_Q4_FY2024_earnings_call.pdf"
+  },
+  {
+    "id": "Q051",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "What proportion of expected 2025 steel needs has been hedged?",
+    "expected_answer": "About 60%.",
+    "source_section": "Q&A",
+    "source_doc": "granite_Q4_FY2024_earnings_call.pdf"
+  },
+  {
+    "id": "Q052",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "Which analyst asked about the long-term plan for aftermarket services in the Q4 FY2024 call?",
+    "expected_answer": "Michael Brandt (Harlow Securities)",
+    "source_section": "Q&A",
+    "source_doc": "granite_Q4_FY2024_earnings_call.pdf"
+  },
+  {
+    "id": "Q053",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "What one-off costs affected cost of goods sold in 2023?",
+    "expected_answer": "One-off consolidation costs of USD 27 million.",
+    "source_section": "CEO remarks",
+    "source_doc": "granite_Q4_FY2023_earnings_call.pdf"
+  },
+  {
+    "id": "Q054",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "How large is the undrawn revolving credit facility mentioned in the FY2023 call?",
+    "expected_answer": "USD 300 million.",
+    "source_section": "CFO remarks",
+    "source_doc": "granite_Q4_FY2023_earnings_call.pdf"
+  },
+  {
+    "id": "Q055",
+    "company": "Granite Manufacturing Co.",
+    "category": "transcript",
+    "question": "When did the Board approve the plant closures, and which plants were involved?",
+    "expected_answer": "8 February 2024; Dayton (Ohio) and Sheffield (UK).",
+    "source_section": "CEO remarks",
+    "source_doc": "granite_Q4_FY2023_earnings_call.pdf; granite_annual_report_FY2023.pdf"
+  },
+  {
+    "id": "Q056",
+    "company": "Granite Manufacturing Co.",
+    "category": "unanswerable",
+    "question": "What was the salary of Granite's CEO in FY2024?",
+    "expected_answer": "NOT_IN_DOCUMENT - compensation is not disclosed; the assistant should say it cannot find this.",
+    "source_section": "-",
+    "source_doc": "-"
+  },
+  {
+    "id": "Q057",
+    "company": "Granite Manufacturing Co.",
+    "category": "unanswerable",
+    "question": "What is Granite's share price today?",
+    "expected_answer": "NOT_IN_DOCUMENT - the documents contain no market price; the assistant should decline.",
+    "source_section": "-",
+    "source_doc": "-"
+  },
+  {
+    "id": "Q058",
+    "company": "Granite Manufacturing Co.",
+    "category": "unanswerable",
+    "question": "How many employees did Granite have in FY2019?",
+    "expected_answer": "NOT_IN_DOCUMENT - only FY2022 to FY2024 are covered.",
+    "source_section": "-",
+    "source_doc": "-"
+  },
+  {
+    "id": "Q059",
+    "company": "Granite Manufacturing Co.",
+    "category": "memory_followup",
+    "question": "(Turn 1) What was Granite's revenue in FY2024?  (Turn 2) And what about the year before?",
+    "expected_answer": "Turn 2 should resolve to FY2023 revenue: USD 3,250.5 million",
+    "source_section": "Income Statement",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q060",
+    "company": "Granite Manufacturing Co.",
+    "category": "memory_followup",
+    "question": "(Turn 1) What is Granite's current ratio?  (Turn 2) How does that compare with its quick ratio?",
+    "expected_answer": "Current 1.61 vs quick 1.00",
+    "source_section": "Financial Highlights",
+    "source_doc": "granite_annual_report_FY2024.pdf"
+  },
+  {
+    "id": "Q061",
+    "company": "Granite Manufacturing Co.",
+    "category": "memory_followup",
+    "question": "(Turn 1) What was revenue in Q3 FY2024?  (Turn 2) And net income for that quarter?",
+    "expected_answer": "Turn 2 should resolve to Q3 FY2024 net income: USD 17.3 million",
+    "source_section": "Results table",
+    "source_doc": "granite_Q3_FY2024_results.pdf"
+  }
+]
