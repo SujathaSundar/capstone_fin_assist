@@ -1,6 +1,0 @@
-pymupdf
-faiss-cpu
-numpy
-tiktoken
-python-dotenv
-openai
