@@ -4,11 +4,10 @@ AI_Chatbot.py - Chunking pipeline for the capstone financial documents.
 Reads every PDF, splits it into meaningful chunks (narrative, table,
 earnings-call Q&A) with metadata, and saves them to chunks.jsonl.
 
-Usage (run from the repository root):
+Usage (run from any working directory):
     python Source_Code/rag/AI_Chatbot.py
 """
 
-import os
 import re
 import json
 from pathlib import Path
@@ -24,15 +23,23 @@ import tiktoken
 # ============================================================
 
 # Chunking
-# Paths are relative to the repository root
+# Resolve paths from this file so the pipeline works from any working directory.
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 FOLDERS = [
-    "Dataset/Synthetic_Documents/annual_reports",
-    "Dataset/Synthetic_Documents/balance_sheets",
-    "Dataset/Synthetic_Documents/quarterly_results",
-    "Dataset/Synthetic_Documents/earnings_calls"
+    PROJECT_ROOT / "Dataset/Synthetic_Documents/annual_reports",
+    PROJECT_ROOT / "Dataset/Synthetic_Documents/balance_sheets",
+    PROJECT_ROOT / "Dataset/Synthetic_Documents/quarterly_results",
+    PROJECT_ROOT / "Dataset/Synthetic_Documents/earnings_calls"
 ]
 
-CHUNKS_FILE = "chunks.jsonl"
+CHUNKS_FILE = PROJECT_ROOT / "chunks.jsonl"
+
+COMPANY_NAMES = {
+    "aurora": "Aurora Retail Holdings Inc.",
+    "granite": "Granite Manufacturing Co.",
+    "helix": "Helix Pharma Industries Ltd.",
+    "meridian": "Meridian Cloud Software Corp."
+}
 
 MAX_TOKENS = 400
 MIN_TOKENS = 60
@@ -63,13 +70,18 @@ def get_metadata(file_path):
     name = filename.lower()
 
     metadata = {
-        "company": filename.split("_")[0],
+        "company": COMPANY_NAMES.get(
+            filename.split("_")[0].lower(), filename.split("_")[0]
+        ),
+        "company_key": filename.split("_")[0].lower(),
         "doc_type": "",
         "fiscal_year": None,
         "quarter": None,
         "period_end": None,
         "audited": False,
-        "source_file": str(file_path)
+        "source_file": Path(file_path).resolve().relative_to(
+            PROJECT_ROOT
+        ).as_posix()
     }
 
     if "annual_report" in name or "annual report" in name:
@@ -174,10 +186,10 @@ def collect_files():
 
     for folder in FOLDERS:
 
-        if not os.path.exists(folder):
+        if not folder.exists():
             continue
 
-        for file in Path(folder).glob("*.pdf"):
+        for file in folder.glob("*.pdf"):
             files.append(str(file))
 
     return files
@@ -849,9 +861,7 @@ def extract_speaker_turns(blocks):
 
     turns = []
 
-    pattern = re.compile(
-        r"^(.+?)\s*\((.*?)\)\s*:\s*(.*)$"
-    )
+    pattern = re.compile(r"^(.+?)(?:\s*\((.*?)\))?\s*:\s*(.*)$")
 
     for block in blocks:
 
@@ -866,7 +876,7 @@ def extract_speaker_turns(blocks):
 
             speaker = match.group(1).strip()
 
-            role = match.group(2).strip()
+            role = (match.group(2) or "Management").strip()
 
             spoken_text = match.group(3).strip()
 
@@ -981,7 +991,7 @@ def create_transcript_chunks(turns):
         else:
 
             is_analyst = (
-                role.lower() != "investor relations"
+                role.lower() not in {"investor relations", "management"}
             )
 
             if is_analyst:
@@ -1157,6 +1167,10 @@ def main():
     """Run the chunking pipeline: all PDFs -> chunks.jsonl."""
 
     run_chunking()
+
+
+if __name__ == "__main__":
+    main()
 
 
 if __name__ == "__main__":
